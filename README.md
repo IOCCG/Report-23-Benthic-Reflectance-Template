@@ -4,4 +4,4 @@ The template contains two sheets: a metadata description and a sheet for recordi
 
 Authors:
 
-Steve Ackleson, Touria Bajjouk, Brian Barnes, Gema Casal, Ved Chirayath, Maycira Costa, Heidi M. Dierssen, Arnold Dekker, Andrea Faltynkova, George Fournier,, Peter Gege, James Goodman, John Hedley, Erin Hestir, Eric Hochberg, Geir Johnsen, Wonkook Kim, Tiit Kutser, Julien Laliberté, Natascha Oppelt, Stuart Phinn, Jaime Pitarch, Chris Roelfsema, Gillian Rowan, Brandon Russell, Eva Scrivner, Asgeir J. Sørensen, Ele Vahtmäe, Murat Van Ardelan, Richard Zimmerman, Øyvind Ødegård
+Steve Ackleson, Touria Bajjouk, Brian Barnes, Gema Casal, Ved Chirayath, Maycira Costa, Heidi M. Dierssen, Arnold Dekker, Andrea Faltynkova, George Fournier,, Peter Gege, James Goodman, John Hedley, Erin Hestir, Eric Hochberg, Geir Johnsen, Wonkook Kim, Tiit Kutser, Julien Laliberté, Natascha Oppelt, Stuart Phinn, Jaime Pitarch, Chris Roelfsema, Gillian Rowan, Brandon Russell, Eva Scrivner, Asgeir J. Sørensen, Ele Vahtmäe, Murat V. Ardelan, Richard Zimmerman, Øyvind Ødegård
